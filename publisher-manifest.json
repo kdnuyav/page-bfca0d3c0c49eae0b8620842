@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "a133067cf68362dc7c8644d7",
+  "owner": "kdnuyav",
+  "repo": "page-bfca0d3c0c49eae0b8620842",
+  "title": "白鲸",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "bfca0d3c0c49eae0b8620842",
+      "a": "白鲸",
+      "b": "2027最新官网",
+      "entity": "白鲸",
+      "brand": "白鲸",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "1f80a797bfff4b02476be38783e4212e72ac5eaef423100f564399a827191b82",
+      "content": {
+        "primary_entity": "白鲸",
+        "keyword1": "白鲸",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备挑选客户端，订阅导入更顺畅",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "先确定设备与流量需求，再对照套餐选择适合的订阅。",
+          "AI_CLOSING_TITLE": "选对套餐再出发",
+          "AI_DESCRIPTION": "，白鲸围绕不同设备与流量需求提供基础版、旗舰版和团队版选择，月付与年付价格清晰，订阅配置步骤简单，适合希望稳定连接海外网络服务的用户按需选用。",
+          "AI_FEATURES_INTRO": "从套餐配置到设备适配，三点快速了解白鲸的使用方式。",
+          "AI_FEATURES_TITLE": "白鲸核心特点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB、3台设备，旗舰版每月300GB、5台设备，团队版每月1000GB、20台设备，按人数与流量对号入座。",
+          "AI_FEATURE_TITLE_1": "按需选择套餐",
+          "AI_FEATURE_TEXT_2": "手机、电脑、路由器等设备可分别安装对应客户端，导入订阅后即可使用，具体以客户端文档说明为准。",
+          "AI_FEATURE_TITLE_2": "多设备客户端适配",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付更省，基础版年付150元、旗舰版年付350元、团队版年付850元，长期使用成本更低。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "三步完成白鲸订阅配置，从选套餐到客户端导入。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "白鲸提供基础版、旗舰版和团队版三档海外加速订阅，覆盖个人到小团队的上网需求，月付与年付价格清晰，按设备导入订阅即可开始使用。",
+          "AI_HERO_SUBTITLE": "白鲸海外加速，按需选套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "月付年付灵活切换",
+          "AI_HIGHLIGHT_3": "多设备客户端分别适配",
+          "AI_PLANS_INTRO": "基础版适合轻度用户，旗舰版流量与设备数更充裕，团队版面向多人协作场景，按需对比即可。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认常用设备数量与每月流量需求，在基础版、旗舰版、团队版中确定一档。",
+          "AI_STEP_TITLE_1": "确定套餐",
+          "AI_STEP_TEXT_2": "查看所选套餐支持的设备并发数与流量额度，确认是否符合日常使用场景。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应设备上安装客户端，按客户端文档导入订阅信息，完成连接配置。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "白鲸海外加速",
+          "AI_FAQ_TITLE": "白鲸常见问答",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "白鲸套餐之间主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "主要区别在每月流量、在线设备数量和节点品质。基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备，含 IPLC 专线游戏加速；团队版每月 1000GB、20 台设备，支持企业定制路由。",
+          "AI_FAQ_QUESTION_2": "按年付能比月付省多少？",
+          "AI_FAQ_ANSWER_2": "基础版月付 ¥15，年付 ¥150；旗舰版月付 ¥35，年付 ¥350；团队版月付 ¥85，年付 ¥850。按年付相当于节省两个月费用。",
+          "AI_FAQ_QUESTION_3": "白鲸支持哪些设备客户端？",
+          "AI_FAQ_ANSWER_3": "Windows、macOS、Android 和 iOS 均有对应客户端，安装后导入订阅即可连接。不同系统客户端的具体适配情况可查看发布页说明。",
+          "AI_FAQ_QUESTION_4": "超出套餐设备数量会怎样？",
+          "AI_FAQ_ANSWER_4": "套餐按同时在线设备数量限制，超出数量时新设备可能无法连接。需要更多设备可升级到旗舰版或团队版，分别支持 5 台和 20 台在线。",
+          "AI_FAQ_QUESTION_5": "订阅到期后如何续费？",
+          "AI_FAQ_ANSWER_5": "在购买页面选择原套餐或新套餐，按周期完成支付后订阅有效期自动延长。月付与年付可随时切换，年付价格更优惠。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrw1gzm056lc1n.com",
+    "host": "xn--yfrw1gzm056lc1n.com"
+  },
+  "file_hashes": {
+    "index.html": "446e382fd710c5739c313656fa6aab7eb33e570475a69d9d0c9d19ad779cc847",
+    "sitemap.xml": "f9c7e503661dd0222460e8a34717839ff0fcda85d6a1278641744806c54f3f09",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6942ed18051c3771e717c6b416cc87c9e42fc83967c240bdf0548cabe49e529f",
+    "robots.txt": "0df44dd6fe577294ea97d3600fc5a0328f67c7e93f27c1b71b033fb3013f6f15",
+    "0bc13d7bfffe86e4ae65ae231a32349e.txt": "dfbeba0b5a65fdf940f6eaa5298d464fb973da08c93c8311a8732194225b8711"
+  },
+  "revision": "60382c6cfa8a35542baf3894c9265205ba1aae092acf506d62689c050fedb4a2"
+}
